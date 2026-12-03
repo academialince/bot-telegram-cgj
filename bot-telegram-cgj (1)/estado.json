@@ -1,5 +1,5 @@
 {
- "indice": 6,
+ "indice": 8,
  "usadas": {
   "data/tema03_constitucional.csv": [
    "80f2828c15cd",
@@ -83,7 +83,8 @@
    "8fa2a6fd21b4",
    "e4343c7536f4",
    "91187ba006e4",
-   "b22962e3dec5"
+   "b22962e3dec5",
+   "ad18e05b5d2f"
   ],
   "data/tema02_igualdad.csv": [
    "484c89cd1053",
@@ -99,7 +100,8 @@
    "83daa8a0cea6",
    "8ad4c6754ba1",
    "0cecd704eb46",
-   "3fa883d31498"
+   "3fa883d31498",
+   "f7205c2f2b69"
   ],
   "data/tema06_procesal_penal.csv": [
    "0ddf4cbdcee9",
@@ -167,16 +169,6 @@
   ]
  },
  "historial": [
-  {
-   "fecha": "2026-11-18 17:30",
-   "tema": "Derecho Administrativo",
-   "id": "b1bf5e02f0cb"
-  },
-  {
-   "fecha": "2026-11-18 17:30",
-   "tema": "Igualdad efectiva de mujeres y hombres",
-   "id": "f50cf361831c"
-  },
   {
    "fecha": "2026-11-19 08:30",
    "tema": "Derecho Procesal Penal",
@@ -466,6 +458,16 @@
    "fecha": "2026-12-02 17:30",
    "tema": "Derecho Civil",
    "id": "668c307b5ce5"
+  },
+  {
+   "fecha": "2026-12-03 08:30",
+   "tema": "Derecho Administrativo",
+   "id": "ad18e05b5d2f"
+  },
+  {
+   "fecha": "2026-12-03 08:31",
+   "tema": "Igualdad efectiva de mujeres y hombres",
+   "id": "f7205c2f2b69"
   }
  ]
 }
