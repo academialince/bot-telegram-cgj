@@ -1,5 +1,5 @@
 {
- "indice": 2,
+ "indice": 6,
  "usadas": {
   "data/tema03_constitucional.csv": [
    "80f2828c15cd",
@@ -52,7 +52,8 @@
    "ca6dead2ef3c",
    "0034bf107706",
    "e8ff43e77207",
-   "6112508e4b4f"
+   "6112508e4b4f",
+   "af169eef0ecd"
   ],
   "data/tema04_civil.csv": [
    "a9dbdac0cc0c",
@@ -69,7 +70,8 @@
    "8ee149d09274",
    "18385f507480",
    "1ada83f86ca9",
-   "668c307b5ce5"
+   "668c307b5ce5",
+   "f36a5bddb6be"
   ],
   "data/tema07_administrativo.csv": [
    "6dbcf095c511",
@@ -175,16 +177,6 @@
   ]
  },
  "historial": [
-  {
-   "fecha": "2026-11-20 17:30",
-   "tema": "Fuerzas y Cuerpos de Seguridad. Guardia Civil",
-   "id": "d59c3cacb6e3"
-  },
-  {
-   "fecha": "2026-11-20 17:30",
-   "tema": "Derecho Civil",
-   "id": "dcb8b680fd31"
-  },
   {
    "fecha": "2026-11-21 08:30",
    "tema": "Derecho Administrativo",
@@ -474,6 +466,16 @@
    "fecha": "2026-12-04 08:30",
    "tema": "Derechos Humanos",
    "id": "b66f522941a0"
+  },
+  {
+   "fecha": "2026-12-04 17:30",
+   "tema": "Fuerzas y Cuerpos de Seguridad. Guardia Civil",
+   "id": "af169eef0ecd"
+  },
+  {
+   "fecha": "2026-12-04 17:30",
+   "tema": "Derecho Civil",
+   "id": "f36a5bddb6be"
   }
  ]
 }
