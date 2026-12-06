@@ -1,5 +1,5 @@
 {
- "indice": 0,
+ "indice": 2,
  "usadas": {
   "data/tema03_constitucional.csv": [
    "80f2828c15cd",
@@ -17,7 +17,8 @@
    "57881d912937",
    "c0bbf7500156",
    "b197e2a67f6e",
-   "ff63abe97358"
+   "ff63abe97358",
+   "de776103524c"
   ],
   "data/tema01_derechos_humanos.csv": [
    "fd78b4243e1e",
@@ -35,7 +36,8 @@
    "29a337d4f5ad",
    "c49b5ae8d0ad",
    "f99d8517973a",
-   "b66f522941a0"
+   "b66f522941a0",
+   "a0b659a42e80"
   ],
   "data/tema08_guardia_civil.csv": [
    "0bf7b3edd1ba",
@@ -183,16 +185,6 @@
   ]
  },
  "historial": [
-  {
-   "fecha": "2026-11-22 17:30",
-   "tema": "Derecho Constitucional",
-   "id": "05fee8cfa956"
-  },
-  {
-   "fecha": "2026-11-22 17:30",
-   "tema": "Derechos Humanos",
-   "id": "01150ee61101"
-  },
   {
    "fecha": "2026-11-23 08:30",
    "tema": "Fuerzas y Cuerpos de Seguridad. Guardia Civil",
@@ -482,6 +474,16 @@
    "fecha": "2026-12-06 08:30",
    "tema": "Topografía",
    "id": "216ad8b6c87b"
+  },
+  {
+   "fecha": "2026-12-06 17:30",
+   "tema": "Derecho Constitucional",
+   "id": "de776103524c"
+  },
+  {
+   "fecha": "2026-12-06 17:30",
+   "tema": "Derechos Humanos",
+   "id": "a0b659a42e80"
   }
  ]
 }
