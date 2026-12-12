@@ -1,5 +1,5 @@
 {
- "indice": 8,
+ "indice": 10,
  "usadas": {
   "data/tema03_constitucional.csv": [
    "80f2828c15cd",
@@ -145,7 +145,8 @@
    "cd652091eb0c",
    "3800f51267a0",
    "4ddbf7d6cd22",
-   "1dc63476a1b2"
+   "1dc63476a1b2",
+   "b955f94d3015"
   ],
   "data/tema09_deontologia.csv": [
    "7d03e96dcd6e",
@@ -165,7 +166,8 @@
    "07030b788742",
    "c952e45b3c92",
    "40d42c5f0588",
-   "603869019fe3"
+   "603869019fe3",
+   "821636836f69"
   ],
   "data/tema05_penal.csv": [
    "0c6110f327df",
@@ -209,16 +211,6 @@
   ]
  },
  "historial": [
-  {
-   "fecha": "2026-11-29 08:30",
-   "tema": "Derecho Procesal Penal",
-   "id": "ce3ebcd1f3f6"
-  },
-  {
-   "fecha": "2026-11-29 08:30",
-   "tema": "Deontología profesional",
-   "id": "7b7d4b1199e6"
-  },
   {
    "fecha": "2026-11-29 17:30",
    "tema": "Derecho Penal",
@@ -508,6 +500,16 @@
    "fecha": "2026-12-12 08:30",
    "tema": "Igualdad efectiva de mujeres y hombres",
    "id": "50e6c90816ad"
+  },
+  {
+   "fecha": "2026-12-12 10:00",
+   "tema": "Derecho Procesal Penal",
+   "id": "b955f94d3015"
+  },
+  {
+   "fecha": "2026-12-12 10:00",
+   "tema": "Deontología profesional",
+   "id": "821636836f69"
   }
  ]
 }
