@@ -1,5 +1,5 @@
 {
- "indice": 10,
+ "indice": 0,
  "usadas": {
   "data/tema03_constitucional.csv": [
    "80f2828c15cd",
@@ -223,7 +223,8 @@
    "864915d87322",
    "c123dac37fa6",
    "2c115caebe86",
-   "8caf9f5d9577"
+   "8caf9f5d9577",
+   "95483e8c6194"
   ],
   "data/tema10_topografia.csv": [
    "801ad1a971bf",
@@ -247,20 +248,11 @@
    "bb58b052f902",
    "0a7b2fb5e446",
    "bc522e299ebc",
-   "b1592a3e3e7c"
+   "b1592a3e3e7c",
+   "a95fdb314295"
   ]
  },
  "historial": [
-  {
-   "fecha": "2026-12-09 08:30",
-   "tema": "Derecho Penal",
-   "id": "e3f9a5615340"
-  },
-  {
-   "fecha": "2026-12-09 08:30",
-   "tema": "Topografía",
-   "id": "1b8cfda05751"
-  },
   {
    "fecha": "2026-12-09 17:31",
    "tema": "Derecho Constitucional",
@@ -550,6 +542,16 @@
    "fecha": "2026-12-21 08:30",
    "tema": "Deontología profesional",
    "id": "c9eb26156f47"
+  },
+  {
+   "fecha": "2026-12-21 17:30",
+   "tema": "Derecho Penal",
+   "id": "95483e8c6194"
+  },
+  {
+   "fecha": "2026-12-21 17:30",
+   "tema": "Topografía",
+   "id": "a95fdb314295"
   }
  ]
 }
